@@ -1,0 +1,6 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "python -c \"import json,sys,os; d=json.load(sys.stdin); cwd=os.path.basename(os.getcwd()); model=d.get('model',{}).get('display_name','n/a'); cw=d.get('context_window',{}); rem=cw.get('remaining_percentage','n/a'); max_t=cw.get('context_window_size'); max_s='' if not max_t else (' / '+str(max_t//1000)+'k' if max_t>=1000 else ' / '+str(max_t)); print(f'{cwd} | {model} | Context: {rem}% remaining{max_s}')\""
+  }
+}

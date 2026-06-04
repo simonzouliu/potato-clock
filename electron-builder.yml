@@ -1,0 +1,22 @@
+appId: com.potato-clock.app
+productName: 小番茄专注时钟
+directories:
+  buildResources: build
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+extraResources:
+  - from: src/assets/sounds
+    to: sounds
+win:
+  target:
+    - nsis
+  icon: src/assets/icons/tomato.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  installerIcon: src/assets/icons/tomato.png
+  uninstallerIcon: src/assets/icons/tomato.png
+  installerHeaderIcon: src/assets/icons/tomato.png
